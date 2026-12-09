@@ -341,6 +341,14 @@ font-weight: var(--fw-b);
   flex-direction: column;
   flex: 1;
 }
+/* Bajada corta (tarjetas del home): máximo 2 líneas. Cultura (eje.html) no lleva esta clase y muestra la bajada completa */
+.entry-grid--corta .entry-content > p:not(.entry-info) {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+}
 /* Columna "Lo nuevo": tarjetas horizontales */
 @media (min-width: 768px) {
   .horizontal {
