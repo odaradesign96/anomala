@@ -101,25 +101,16 @@
         02 La mirada Anómala y lámina de cierre). No agregar texto sin validación del equipo.
         Equipo y Contacto son bloques nuevos: sus textos son de ejemplo.
       -->
-      <!-- Collage de la marca: franja animada bajo el nav, solo en Quiénes somos -->
-      <div class="image-hero">
-        <!--
-          COLLAGE DEL HERO — cada recorte se ajusta con su atributo style:
-            --x  borde izquierdo, en % del ancho del collage (negativo = se sale por la izquierda)
-            --y  borde superior, en % del alto del collage (negativo = se sale por arriba)
-            --w  ancho, en % del ancho del collage (el alto se calcula solo)
-            --r  giro en grados (negativo = antihorario)
-            --z  capa: número más alto queda encima
-          Se mueve con el mouse (script.js). En la portada se quitó; aquí se mantiene. Modo de edición: ver referencia-v1/.
-        -->
-    
-        <img class="hero-tear" src="rasgado-bottom-gray.webp" alt="" />
-      </div>
       <article>
-        <!-- 01 · Identidad editorial: misma franja con papel rasgado que la sección "Quiénes somos" del home -->
-        <section class=" py-0 bg-dark">
+        <!--
+          01 · Identidad editorial: franja negra con papel recortado arriba y abajo (.franja-rasgada, en style.css).
+          Los recortes son imágenes decorativas: su parte oscura es del color de fondo de la página (#131313),
+          así la franja negra queda "pegada" entre dos tiras de papel roto.
+        -->
+        <section class="franja-rasgada">
+          <img class="franja-rasgada__borde franja-rasgada__borde--top" src="rasgado-top.webp" alt="" />
           <div class="container-fluid text-center">
-            <p class="etiqueta mb-2">Quiénes somos</p>
+            <p class="etiqueta mb-3">Quiénes somos</p>
             <h1 class="mb-4 frase-grande">Una mirada propia</h1>
             <div class="row justify-content-center">
               <div class="col-12 col-lg-8">
@@ -127,7 +118,7 @@
               </div>
             </div>
           </div>
-          <img class="w-100" src="rasgado-bottom.webp" alt="" />
+          <img class="franja-rasgada__borde franja-rasgada__borde--bottom" src="rasgado-bottom.webp" alt="" />
         </section>
 
         <div class="container-fluid">

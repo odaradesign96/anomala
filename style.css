@@ -522,6 +522,38 @@ font-weight: var(--fw-b);
   color: var(--brand);
 }
 
+/* Franja rasgada (Quiénes somos): banda negra con papel recortado arriba y abajo.
+   Los bordes (rasgado-top / rasgado-bottom, 2560×205) miden 8vw de alto; el relleno los deja libres
+   y suma aire para que el texto no quede pegado al header */
+.franja-rasgada {
+  --borde-alto: 8vw;
+  position: relative;
+  background-color: #000;
+  padding: calc(var(--borde-alto) + clamp(2.5rem, 6vw, 6rem)) 0;
+}
+.franja-rasgada__borde {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: var(--borde-alto);
+  pointer-events: none;
+}
+.franja-rasgada__borde--top {
+  top: -1px;
+}
+.franja-rasgada__borde--bottom {
+  bottom: -1px;
+}
+@media (max-width: 767.98px) {
+  .franja-rasgada {
+    --borde-alto: 12vw;
+  }
+  .franja-rasgada__borde {
+    object-fit: cover;
+    object-position: center;
+  }
+}
+
 /* Sección rasgada: bloque violeta con bordes de papel roto arriba y abajo */
 .s-rasgada {
   padding: var(--xl);
