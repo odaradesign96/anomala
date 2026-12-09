@@ -97,19 +97,16 @@
 
       <!--
         COLUMNA (en WordPress: single.php cuando el formato es "Columna").
-        La firma va junto al título y no hay imagen principal. Aviso de opinión según la Brújula:
+        La firma va antes del título y la imagen de portada después de la bajada. Aviso de opinión según la Brújula:
         información, interpretación y opinión aparecen diferenciadas.
       -->
       <article class="pt-5">
         <div class="container-fluid">
-          <div class="row g-5">
+          <div class="row g-5 justify-content-center">
             <div class="col-12 col-lg-8">
               <header class="pb-4 mb-4 border-bottom">
-                <!-- Formato · medio (Video/Audio, deducido del contenido; solo si la nota tiene) · tema -->
-                <p class="mb-2"><a class="etiqueta" href="publicaciones.html">Columna</a> · <a class="etiqueta" href="tema.html">Territorios</a></p>
-                <h1>Guía para defender el planeta sin convertirte en un hippie alarmista intragable</h1>
-                <p class="lead">¿Cómo hablar de crisis climática sin arruinar el asado? Alonso Matías Pikaia corre el debate del sermón moral al poder político para defender el agua y el territorio antes de que comiencen los incendios de verano.</p>
-                <div class="d-flex align-items-center gap-3 mt-4">
+                <!-- Orden: autor · formato y tema · título · bajada · imagen de portada -->
+                <div class="d-flex align-items-center gap-3 mb-4">
                   <img class="avatar" style="--avatar: 72px" src="alonso-pikaia-avatar.webp" alt="" width="72" height="72" />
                   <div>
                     <p class="h3 mb-0"><a class="text-reset" href="autor.html">Alonso Matías Pikaia</a></p>
@@ -119,6 +116,14 @@
                     </div>
                   </div>
                 </div>
+                <!-- Formato · medio (Video/Audio, deducido del contenido; solo si la nota tiene) · tema -->
+                <p class="mb-2"><a class="etiqueta" href="publicaciones.html">Columna</a> · <a class="etiqueta" href="tema.html">Territorios</a></p>
+                <h1>Guía para defender el planeta sin convertirte en un hippie alarmista intragable</h1>
+                <p class="lead">¿Cómo hablar de crisis climática sin arruinar el asado? Alonso Matías Pikaia corre el debate del sermón moral al poder político para defender el agua y el territorio antes de que comiencen los incendios de verano.</p>
+                <!-- Imagen de portada (en WordPress: the_post_thumbnail()), la misma de la tarjeta -->
+                <figure class="portada-columna mt-4 mb-0">
+                  <img src="columna-planeta-portada.webp" alt="" />
+                </figure>
               </header>
 
               <!-- Desde aquí: the_content() -->
@@ -206,31 +211,146 @@
                 </section>
             </div>
 
-            <aside class="col-12 col-lg-4" aria-label="Más para explorar">
-              <!-- Otras columnas (mismo formato). Cuando el autor tenga más de una, "Otras columnas de [autor]" -->
-              <h2 class="h3">Más columnas</h2>
-              <ul class="tematicas mb-5">
-                <li><a href="single-columna-algoritmo-quiltro.html">El algoritmo elige al quiltro. ¿Cómo ser creativo en la era de la IA?</a></li>
-                <li><a href="single-columna-financiamiento.html">¿Quién decide qué cultura se financia?</a></li>
-                <li><a href="single-columna-stevie-wonder.html">Cuando Stevie Wonder cambió las reglas de la industria musical</a></li>
-                <li><a href="single-columna-ia.html">Cuando una IA aprende nuestros modismos, ¿qué aprende realmente de nosotros?</a></li>
-                <li><a href="single-columna-boxeo.html">Boxeo en Chile y Club México</a></li>
-                <li><a href="single-columna-meme.html">Meme, humor digital y sátira política</a></li>
-                <li><a href="single-columna-futuro.html">¿Cuándo dejamos de imaginar un futuro mejor?</a></li>
-              </ul>
-
-              <h2 class="h3">Lo más leído</h2>
-              <ol class="tematicas mb-5">
-                <li><span class="c-violet me-2">1.</span><a href="single.html">Cómo Alejandro Jodorowsky inventó el cine de ciencia ficción sin filmar un solo minuto de Dune</a></li>
-                <li><span class="c-violet me-2">2.</span><a href="single-entrevista-orlandini.html">¿De quién es la música?</a></li>
-                <li><span class="c-violet me-2">3.</span><a href="single-columna-boxeo.html">Boxeo en Chile y Club México</a></li>
-                <li><span class="c-violet me-2">4.</span><a href="single-columna-meme.html">Meme, humor digital y sátira política</a></li>
-                <li><span class="c-violet me-2">5.</span><a href="single-entrevista.html">Nadie te pidió que escribieras: Romina Pistolas</a></li>
-              </ol>
-            </aside>
           </div>
         </div>
       </article>
+
+      <!--
+        MÁS PARA EXPLORAR: antes era un menú lateral; ahora va bajo la columna, con portadas.
+        "Más columnas": otras columnas (mismo formato). "Lo más leído": las notas más leídas, en orden.
+      -->
+      <section class="mas-explorar" aria-label="Más para explorar">
+        <div class="container-fluid">
+          <h2>Más columnas</h2>
+          <div class="row row-cols-1 row-cols-sm-2 row-cols-xl-4 g-4 entry-grid entry-grid--corta">
+            <div class="col">
+              <article class="entry-card">
+                <a class="stretched-link" href="single-columna-algoritmo-quiltro.html" tabindex="-1" aria-hidden="true" data-cubre></a>
+                <div class="entry-cat"><a href="publicaciones.html">Columna</a><a href="publicaciones.html">Cultura digital</a></div>
+                <div class="entry-img">
+                  <img class="entry-photo" src="columna-algoritmo-quiltro.webp" alt="" loading="lazy" />
+                </div>
+                <div class="entry-content">
+                  <h3><a class="text-reset" href="single-columna-algoritmo-quiltro.html">El algoritmo elige al quiltro. ¿Cómo ser creativo en la era de la IA?</a></h3>
+                  <p>Con un prompt vago, la IA te entrega lo más previsible. Para armar algo propio, tienes que rellenar tú los espacios en blanco.</p>
+                  <div class="entry-info mt-auto"><span>por Sebastián Ferrada</span><span>3 min</span></div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="entry-card">
+                <a class="stretched-link" href="single-columna-financiamiento.html" tabindex="-1" aria-hidden="true" data-cubre></a>
+                <div class="entry-cat"><a href="publicaciones.html">Columna</a><a href="publicaciones.html">Política cultural</a></div>
+                <div class="entry-img">
+                  <img class="entry-photo" src="columna-financiamiento-gam.webp" alt="" loading="lazy" />
+                </div>
+                <div class="entry-content">
+                  <h3><a class="text-reset" href="single-columna-financiamiento.html">¿Quién decide qué cultura se financia?</a></h3>
+                  <p>El Estado no es un curador: de la polémica por el Simón Bolívar de Dávila a las restricciones en las bases concursables, cada crisis cultural reactiva la trampa de confundir fomento con censura.</p>
+                  <div class="entry-info mt-auto"><span>por Juan Carlos Silva Aldunate</span><span>5 min</span></div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="entry-card">
+                <a class="stretched-link" href="single-columna-stevie-wonder.html" tabindex="-1" aria-hidden="true" data-cubre></a>
+                <div class="entry-cat"><a href="publicaciones.html">Columna</a><a href="publicaciones.html">Música</a></div>
+                <div class="entry-img">
+                  <img class="entry-photo" src="columna-stevie-wonder.webp" alt="" loading="lazy" />
+                </div>
+                <div class="entry-content">
+                  <h3><a class="text-reset" href="single-columna-stevie-wonder.html">Cuando Stevie Wonder cambió las reglas de la industria musical</a></h3>
+                  <p>A cincuenta años de <em>Songs in the Key of Life</em>, la obra de Stevie Wonder demuestra que la libertad creativa, la innovación musical y el éxito comercial pueden coexistir.</p>
+                  <div class="entry-info mt-auto"><span>por Vicente Ramírez</span><span>4 min</span></div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="entry-card">
+                <a class="stretched-link" href="single-columna-ia.html" tabindex="-1" aria-hidden="true" data-cubre></a>
+                <div class="entry-cat"><a href="publicaciones.html">Columna</a><a href="publicaciones.html">Cultura digital</a></div>
+                <div class="entry-img">
+                  <img class="entry-photo" src="https://images.unsplash.com/photo-1662974770404-468fd9660389?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy" />
+                </div>
+                <div class="entry-content">
+                  <h3><a class="text-reset" href="single-columna-ia.html">Cuando una IA aprende nuestros modismos, ¿qué aprende realmente de nosotros?</a></h3>
+                  <p>Qué aprende una IA cuando imita nuestros modismos y qué queda fuera de esa imitación. Una reflexión sobre lenguaje, identidad, territorio y diversidad cultural.</p>
+                  <div class="entry-info mt-auto"><span>por Sebastián Ferrada Aliaga</span><span>8 min</span></div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <h2 class="mt-5 pt-4">Lo más leído</h2>
+          <ol class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 row-cols-xl-5 g-4 entry-grid list-unstyled mb-0">
+            <li class="col">
+              <article class="entry-card">
+                <a class="stretched-link" href="single.html" tabindex="-1" aria-hidden="true" data-cubre></a>
+                <div class="entry-cat"><a href="publicaciones.html">Reportaje</a><a href="publicaciones.html">Cine</a></div>
+                <div class="entry-img">
+                  <img class="entry-photo" src="https://images.unsplash.com/photo-1638732984528-f255c9714619?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy" />
+                </div>
+                <div class="entry-content">
+                  <h3><a class="text-reset" href="single.html">Cómo Alejandro Jodorowsky inventó el cine de ciencia ficción sin filmar un solo minuto de Dune</a></h3>
+                  <div class="entry-info mt-auto"><span>por Isabel Agurto</span><span>9 min</span></div>
+                </div>
+              </article>
+            </li>
+            <li class="col">
+              <article class="entry-card">
+                <a class="stretched-link" href="single-entrevista-orlandini.html" tabindex="-1" aria-hidden="true" data-cubre></a>
+                <div class="entry-cat"><a href="publicaciones.html">Entrevista</a><a href="publicaciones.html">Música</a></div>
+                <div class="entry-img">
+                  <img class="entry-photo" src="https://images.unsplash.com/photo-1782760255215-7a7e24e529a9?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy" />
+                </div>
+                <div class="entry-content">
+                  <h3><a class="text-reset" href="single-entrevista-orlandini.html">¿De quién es la música?</a></h3>
+                  <div class="entry-info mt-auto"><span>por Camila Ibáñez y Carlos Sepúlveda</span><span>14 min</span></div>
+                </div>
+              </article>
+            </li>
+            <li class="col">
+              <article class="entry-card">
+                <a class="stretched-link" href="single-columna-boxeo.html" tabindex="-1" aria-hidden="true" data-cubre></a>
+                <div class="entry-cat"><a href="publicaciones.html">Columna</a><a href="publicaciones.html">Deporte</a></div>
+                <div class="entry-img">
+                  <img class="entry-photo" src="https://images.unsplash.com/photo-1509563268479-0f004cf3f58b?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy" />
+                </div>
+                <div class="entry-content">
+                  <h3><a class="text-reset" href="single-columna-boxeo.html">Boxeo en Chile y Club México</a></h3>
+                  <div class="entry-info mt-auto"><span>por Camilo Espinoza</span><span>6 min</span></div>
+                </div>
+              </article>
+            </li>
+            <li class="col">
+              <article class="entry-card">
+                <a class="stretched-link" href="single-columna-meme.html" tabindex="-1" aria-hidden="true" data-cubre></a>
+                <div class="entry-cat"><a href="publicaciones.html">Columna</a><a href="publicaciones.html">Humor</a></div>
+                <div class="entry-img">
+                  <img class="entry-photo" src="https://images.unsplash.com/photo-1642750572848-bb6ed7ae820c?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy" />
+                </div>
+                <div class="entry-content">
+                  <h3><a class="text-reset" href="single-columna-meme.html">Meme, humor digital y sátira política</a></h3>
+                  <div class="entry-info mt-auto"><span>por Matías Hermosilla</span><span>6 min</span></div>
+                </div>
+              </article>
+            </li>
+            <li class="col">
+              <article class="entry-card">
+                <a class="stretched-link" href="single-entrevista.html" tabindex="-1" aria-hidden="true" data-cubre></a>
+                <div class="entry-cat"><a href="publicaciones.html">Entrevista</a><a href="publicaciones.html">Literatura</a></div>
+                <div class="entry-img">
+                  <img class="entry-photo" src="https://images.unsplash.com/photo-1586943759341-be5595944989?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy" />
+                </div>
+                <div class="entry-content">
+                  <h3><a class="text-reset" href="single-entrevista.html">Nadie te pidió que escribieras: Romina Pistolas</a></h3>
+                  <div class="entry-info mt-auto"><span>por Alonso</span><span>11 min</span></div>
+                </div>
+              </article>
+            </li>
+          </ol>
+        </div>
+      </section>
 
       <!--
         CONVERSACIÓN (en WordPress: comments_template() → comments.php). Bloque idéntico en todos los singles.
@@ -240,7 +360,7 @@
       -->
       <section id="conversacion" aria-labelledby="conversacion-titulo">
         <div class="container-fluid">
-          <div class="row">
+          <div class="row justify-content-center">
             <div class="col-12 col-lg-8">
               <h2 id="conversacion-titulo">Conversación</h2>
 
