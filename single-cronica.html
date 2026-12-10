@@ -102,9 +102,9 @@
         · .cuerpo envuelve the_content(): lo que escribe la redacción en el editor, sin clases propias.
         · Barra lateral (get_sidebar) y "Sigue leyendo" (notas relacionadas por eje).
       -->
-        <article class="pt-5">
+        <article class="pt-5 nota-lectura">
           <div class="container-fluid">
-            <div class="row g-5">
+            <div class="row g-5 justify-content-center">
               <div class="col-12 col-lg-8">
                 <header>
                   <!-- Formato · medio (Video/Audio, deducido del contenido; solo si la nota tiene) · tema -->
@@ -197,40 +197,146 @@
                 </section>
               </div>
 
-              <aside class="col-12 col-lg-4" aria-label="Más para explorar">
-              <h2 class="h3">Lo más leído</h2>
-              <ol class="tematicas mb-5">
-                <li><span class="c-violet me-2">1.</span><a href="single.html">Cómo Alejandro Jodorowsky inventó el cine de ciencia ficción sin filmar un solo minuto de Dune</a></li>
-                <li><span class="c-violet me-2">2.</span><a href="single-entrevista-orlandini.html">¿De quién es la música?</a></li>
-                <li><span class="c-violet me-2">3.</span><a href="single-columna-boxeo.html">Boxeo en Chile y Club México</a></li>
-                <li><span class="c-violet me-2">4.</span><a href="single-columna-meme.html">Meme, humor digital y sátira política</a></li>
-                <li><span class="c-violet me-2">5.</span><a href="single-entrevista.html">Nadie te pidió que escribieras: Romina Pistolas</a></li>
-              </ol>
-
-              <h2 class="h3">Próximamente en cartelera</h2>
-              <div class="vstack gap-3">
-                <article class="evento" style="--d: var(--ui-highlight)">
-                  <time class="evento-fecha" datetime="2026-10-09">Vie<b>09</b>oct</time>
-                  <div class="entry-content">
-                    <span class="etiqueta">Teatro</span>
-                    <h3>Las cosas que no dijimos</h3>
-                    <div class="entry-info"><span>Sala Teatro del Puente · Santiago</span></div>
-                  </div>
-                </article>
-                <article class="evento" style="--d: var(--ui-success)">
-                  <time class="evento-fecha" datetime="2026-10-10">Sáb<b>10</b>oct</time>
-                  <div class="entry-content">
-                    <span class="etiqueta">Música</span>
-                    <h3>Cumbia de cerro: noche de bandas locales</h3>
-                    <div class="entry-info"><span>Centro cultural de barrio · Valparaíso</span></div>
-                  </div>
-                </article>
-              </div>
-              <a class="btn-brand mt-3 mb-5" href="cartelera.html">Ver cartelera completa</a>
-              </aside>
             </div>
           </div>
         </article>
+
+      <!--
+        MÁS PARA EXPLORAR: igual que en las columnas, bajo la nota y con portadas (antes era una barra lateral).
+        "Más notas": otras notas de Vida real y Cultura. "Lo más leído": las notas más leídas, en orden.
+      -->
+      <section class="mas-explorar" aria-label="Más para explorar">
+        <div class="container-fluid">
+          <h2>Más notas</h2>
+          <div class="row row-cols-1 row-cols-sm-2 row-cols-xl-4 g-4 entry-grid entry-grid--corta">
+            <div class="col">
+              <article class="entry-card">
+                <a class="stretched-link" href="single.html" tabindex="-1" aria-hidden="true" data-cubre></a>
+                <div class="entry-cat"><a href="publicaciones.html">Reportaje</a><a href="publicaciones.html">Cine</a></div>
+                <div class="entry-img">
+                  <img class="entry-photo" src="https://images.unsplash.com/photo-1638732984528-f255c9714619?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy" />
+                </div>
+                <div class="entry-content">
+                  <h3><a class="text-reset" href="single.html">Cómo Alejandro Jodorowsky inventó el cine de ciencia ficción sin filmar un solo minuto de Dune</a></h3>
+                  <p>A propósito del estreno de Dune 3, desarmamos la historia del fracaso más influyente de Hollywood. Un recorrido por la no-película del autor chileno y su influencia en el imaginario de la ciencia ficción, para preguntarnos por qué la derrota creativa a veces genera más mito que el éxito de taquilla.</p>
+                  <div class="entry-info mt-auto"><span>por Isabel Agurto</span><span>9 min</span></div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="entry-card">
+                <a class="stretched-link" href="single-ensayo.html" tabindex="-1" aria-hidden="true" data-cubre></a>
+                <div class="entry-cat"><a href="publicaciones.html">Ensayo</a><a href="publicaciones.html">Fotografía</a></div>
+                <div class="entry-img">
+                  <img class="entry-photo" src="https://images.unsplash.com/photo-1788145749232-9373a45863b0?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy" />
+                </div>
+                <div class="entry-content">
+                  <h3><a class="text-reset" href="single-ensayo.html">Coleccionistas psiquiátricos: primera entrega</a></h3>
+                  <p>Retrato de un coleccionista y su relación con los objetos. Una secuencia de fotografías de la persona y su entorno, acompañada de un texto de perfil.</p>
+                  <div class="entry-info mt-auto"><span>por Carlos Sepúlveda, Camila Ibáñez y Catalina</span><span>12 min</span></div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="entry-card">
+                <a class="stretched-link" href="single-entrevista.html" tabindex="-1" aria-hidden="true" data-cubre></a>
+                <div class="entry-cat"><a href="publicaciones.html">Entrevista</a><a href="publicaciones.html">Literatura</a></div>
+                <div class="entry-img">
+                  <img class="entry-photo" src="https://images.unsplash.com/photo-1586943759341-be5595944989?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy" />
+                </div>
+                <div class="entry-content">
+                  <h3><a class="text-reset" href="single-entrevista.html">Nadie te pidió que escribieras: Romina Pistolas</a></h3>
+                  <p>Conversación con Romina Pistolas sobre sus comienzos, obstáculos y procesos de escritura. Primera entrega de la serie de entrevistas a escritores latinoamericanos.</p>
+                  <div class="entry-info mt-auto"><span>por Alonso</span><span>11 min</span></div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="entry-card">
+                <a class="stretched-link" href="single-entrevista-orlandini.html" tabindex="-1" aria-hidden="true" data-cubre></a>
+                <div class="entry-cat"><a href="publicaciones.html">Entrevista</a><a href="publicaciones.html">Música</a></div>
+                <div class="entry-img">
+                  <img class="entry-photo" src="https://images.unsplash.com/photo-1782760255215-7a7e24e529a9?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy" />
+                </div>
+                <div class="entry-content">
+                  <h3><a class="text-reset" href="single-entrevista-orlandini.html">¿De quién es la música?</a></h3>
+                  <p>Conversación con Luis Orlandini sobre el acceso a la música docta, su relación con lo popular y la educación artística.</p>
+                  <div class="entry-info mt-auto"><span>por Camila Ibáñez y Carlos Sepúlveda</span><span>14 min</span></div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <h2 class="mt-5 pt-4">Lo más leído</h2>
+          <ol class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 row-cols-xl-5 g-4 entry-grid list-unstyled mb-0">
+            <li class="col">
+              <article class="entry-card">
+                <a class="stretched-link" href="single.html" tabindex="-1" aria-hidden="true" data-cubre></a>
+                <div class="entry-cat"><a href="publicaciones.html">Reportaje</a><a href="publicaciones.html">Cine</a></div>
+                <div class="entry-img">
+                  <img class="entry-photo" src="https://images.unsplash.com/photo-1638732984528-f255c9714619?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy" />
+                </div>
+                <div class="entry-content">
+                  <h3><a class="text-reset" href="single.html">Cómo Alejandro Jodorowsky inventó el cine de ciencia ficción sin filmar un solo minuto de Dune</a></h3>
+                  <div class="entry-info mt-auto"><span>por Isabel Agurto</span><span>9 min</span></div>
+                </div>
+              </article>
+            </li>
+            <li class="col">
+              <article class="entry-card">
+                <a class="stretched-link" href="single-entrevista-orlandini.html" tabindex="-1" aria-hidden="true" data-cubre></a>
+                <div class="entry-cat"><a href="publicaciones.html">Entrevista</a><a href="publicaciones.html">Música</a></div>
+                <div class="entry-img">
+                  <img class="entry-photo" src="https://images.unsplash.com/photo-1782760255215-7a7e24e529a9?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy" />
+                </div>
+                <div class="entry-content">
+                  <h3><a class="text-reset" href="single-entrevista-orlandini.html">¿De quién es la música?</a></h3>
+                  <div class="entry-info mt-auto"><span>por Camila Ibáñez y Carlos Sepúlveda</span><span>14 min</span></div>
+                </div>
+              </article>
+            </li>
+            <li class="col">
+              <article class="entry-card">
+                <a class="stretched-link" href="single-columna-boxeo.html" tabindex="-1" aria-hidden="true" data-cubre></a>
+                <div class="entry-cat"><a href="publicaciones.html">Columna</a><a href="publicaciones.html">Deporte</a></div>
+                <div class="entry-img">
+                  <img class="entry-photo" src="https://images.unsplash.com/photo-1509563268479-0f004cf3f58b?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy" />
+                </div>
+                <div class="entry-content">
+                  <h3><a class="text-reset" href="single-columna-boxeo.html">Boxeo en Chile y Club México</a></h3>
+                  <div class="entry-info mt-auto"><span>por Camilo Espinoza</span><span>6 min</span></div>
+                </div>
+              </article>
+            </li>
+            <li class="col">
+              <article class="entry-card">
+                <a class="stretched-link" href="single-columna-meme.html" tabindex="-1" aria-hidden="true" data-cubre></a>
+                <div class="entry-cat"><a href="publicaciones.html">Columna</a><a href="publicaciones.html">Humor</a></div>
+                <div class="entry-img">
+                  <img class="entry-photo" src="https://images.unsplash.com/photo-1642750572848-bb6ed7ae820c?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy" />
+                </div>
+                <div class="entry-content">
+                  <h3><a class="text-reset" href="single-columna-meme.html">Meme, humor digital y sátira política</a></h3>
+                  <div class="entry-info mt-auto"><span>por Matías Hermosilla</span><span>6 min</span></div>
+                </div>
+              </article>
+            </li>
+            <li class="col">
+              <article class="entry-card">
+                <a class="stretched-link" href="single-entrevista.html" tabindex="-1" aria-hidden="true" data-cubre></a>
+                <div class="entry-cat"><a href="publicaciones.html">Entrevista</a><a href="publicaciones.html">Literatura</a></div>
+                <div class="entry-img">
+                  <img class="entry-photo" src="https://images.unsplash.com/photo-1586943759341-be5595944989?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy" />
+                </div>
+                <div class="entry-content">
+                  <h3><a class="text-reset" href="single-entrevista.html">Nadie te pidió que escribieras: Romina Pistolas</a></h3>
+                  <div class="entry-info mt-auto"><span>por Alonso</span><span>11 min</span></div>
+                </div>
+              </article>
+            </li>
+          </ol>
+        </div>
+      </section>
 
       <!--
         CONVERSACIÓN (en WordPress: comments_template() → comments.php). Bloque idéntico en todos los singles.
@@ -240,7 +346,7 @@
       -->
       <section id="conversacion" aria-labelledby="conversacion-titulo">
         <div class="container-fluid">
-          <div class="row">
+          <div class="row justify-content-center">
             <div class="col-12 col-lg-8">
               <h2 id="conversacion-titulo">Conversación</h2>
 
