@@ -738,26 +738,18 @@
       </section>
 
       <!--
-        ALIANZAS: logos ordenados desde el administrador. Por definir.
+        ALIANZAS: logos en blanco sobre fondo transparente (alianza-*.webp), ordenados desde el administrador.
+        Cada logo cabe en la misma caja (.alianzas__logo) para que se vean de un peso parecido.
         En WordPress, si no hay alianzas confirmadas el bloque completo no se imprime.
       -->
-      <section>
+      <section class="alianzas" aria-labelledby="alianzas-titulo">
         <div class="container-fluid mt-5">
-          <h2>Alianzas</h2>
-          <div class="row row-cols-2 row-cols-md-4 row-cols-xl-6 g-4 text-center">
-            <div class="col">
-              <div class="logo-pendiente h-100">Logo por definir</div>
-            </div>
-            <div class="col">
-              <div class="logo-pendiente h-100">Logo por definir</div>
-            </div>
-            <div class="col">
-              <div class="logo-pendiente h-100">Logo por definir</div>
-            </div>
-            <div class="col">
-              <div class="logo-pendiente h-100">Logo por definir</div>
-            </div>
-          </div>
+          <h2 id="alianzas-titulo">Alianzas</h2>
+          <ul class="alianzas__lista list-unstyled mb-0">
+            <li class="alianzas__logo"><img src="alianza-red-salas-teatro.webp" alt="Red Salas de Teatro Metropolitana" width="561" height="657" loading="lazy" /></li>
+            <li class="alianzas__logo"><img src="alianza-arte-y-punto.webp" alt="arte&amp;punto, asociación de agentes culturales" width="1200" height="371" loading="lazy" /></li>
+            <li class="alianzas__logo"><img src="alianza-red-festivales.webp" alt="Red de Festivales Artes Escénicas Chile" width="947" height="367" loading="lazy" /></li>
+          </ul>
         </div>
       </section>
 
