@@ -856,12 +856,12 @@ font-weight: var(--fw-b);
 .single .cuerpo {
   font-family: var(--font-read);
 }
-/* Texto de lectura de las notas un paso más grande (~19px → ~22px en pantallas grandes).
+/* Texto de lectura de las notas: 22px, creciendo hasta 24px en pantallas desde ~1440px.
    Solo los párrafos y listas directos de .cuerpo: las citas destacadas y los pies de foto conservan su tamaño */
 .single .cuerpo > p,
 .single .cuerpo > ul,
 .single .cuerpo > ol {
-  font-size: var(--md);
+  font-size: clamp(22px, 1.25vw + 6px, 24px);
 }
 .cuerpo h2 {
   margin-top: var(--xl);
