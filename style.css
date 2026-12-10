@@ -1320,6 +1320,12 @@ font-weight: var(--fw-b);
   padding: 10px 14px;
   background: #fff;
 }
+/* Sello oficial Ley de Donaciones Culturales, versión en blanco (logo-donaciones-culturales.webp) */
+.logo-donaciones {
+  width: clamp(220px, 30vw, 340px);
+  max-width: 100%;
+  height: auto;
+}
 /* Alianzas (home): logos en blanco, centrados en una fila; cada uno en una caja del mismo tamaño */
 .alianzas__lista {
   display: flex;
