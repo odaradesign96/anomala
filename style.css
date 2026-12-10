@@ -366,6 +366,24 @@ font-weight: var(--fw-b);
   border: 1px solid #fff;
   border-radius: 10px;
 }
+/* ---------- Columna: columna de lectura tomada de 421.news ----------
+   El texto de la nota va en una columna de ~700px, centrada bajo la cabecera, y justificado. */
+.nota-columna .cuerpo {
+  max-width: 700px;
+  margin-inline: auto;
+}
+/* La bajada (subtítulo) de la cabecera, al mismo tamaño que el texto de la columna */
+.nota-columna .lead {
+  font-size: clamp(22px, 1.25vw + 6px, 24px);
+}
+/* Texto justificado, con guiones automáticos (html lang="es") para que no queden huecos entre palabras */
+.nota-columna .cuerpo > p,
+.nota-columna .cuerpo > ul,
+.nota-columna .cuerpo > ol {
+  text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
 /* Más para explorar (columnas): bloque de portadas bajo el texto, separado de "Sobre el autor" y de la conversación */
 .mas-explorar {
   margin-top: clamp(1rem, 2vw, 2rem);
